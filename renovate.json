@@ -18,6 +18,10 @@
       "matchManagers": ["dockerfile", "docker-compose", "github-actions"],
       "enabled": false,
       "description": "Base image and CI actions are covered by Dependabot; Renovate only owns the OpenCode pin. Also avoids bumping this repo's own image reference in docker-compose.yaml."
+    },
+    {
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true
     }
   ]
 }
